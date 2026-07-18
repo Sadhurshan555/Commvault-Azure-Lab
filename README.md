@@ -393,8 +393,7 @@ Commvault-Azure-Lab
 │
 ├── terraform
 │   ├── main.tf
-│   ├── variables.tf
-│   ├── terraform.tfvars
+│   └── variables.tf
 │
 ├── screenshots
 │
@@ -408,13 +407,6 @@ Commvault-Azure-Lab
 │   ├── 08-storage-policy.png
 │   ├── 09-backup-job.png
 │   └── 10-restore-job.png
-│
-├── docs
-│
-│   ├── Installation.md
-│   ├── Backup.md
-│   ├── Restore.md
-│   ├── Troubleshooting.md
 │
 └── README.md
 ```
